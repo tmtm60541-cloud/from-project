@@ -1,0 +1,110 @@
+/* 1. นำเข้า Web Font จาก Google Fonts (โจทย์ข้อ 2) */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap');
+
+/* 2. ตั้งค่าพื้นฐานและฟอนต์ */
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+    margin: 0;
+}
+
+/* 3. จัดการ Container ของฟอร์ม */
+.form-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 800px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #5f27cd; /* สีหัวข้อหลัก */
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+/* 4. การจัดเลย์เอาต์แบบ Grid (เพื่อให้ฟิลด์เรียงกันสวยๆ) */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* แบ่ง 2 คอลัมน์ */
+    gap: 20px;
+}
+
+/* 5. ตกแต่ง Label และ Input */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* สไตล์ Input ทุกรูปแบบ */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #edf2f7;
+    border-radius: 10px;
+    font-family: 'Kanit', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* เอฟเฟกต์ตอนคลิกพิมพ์ (Focus) */
+input:focus, textarea:focus, select:focus {
+    border-color: #5f27cd;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(95, 39, 205, 0.1);
+}
+
+/* ส่วนของวิทยุ (Radio) */
+.radio-group {
+    display: flex;
+    gap: 15px;
+    padding-top: 10px;
+}
+
+/* 6. ตกแต่งปุ่ม Submit */
+.btn-submit {
+    grid-column: span 2; /* ให้ปุ่มยาวเต็ม 2 คอลัมน์ */
+    background: linear-gradient(135deg, #5f27cd, #341f97);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(95, 39, 205, 0.3);
+}
+
+/* 7. Responsive: สำหรับหน้าจอมือถือ */
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr; /* ปรับเหลือคอลัมน์เดียว */
+    }
+    .btn-submit {
+        grid-column: span 1;
+    }
+}

@@ -1,0 +1,136 @@
+body {
+   margin: 0;
+   background-color: rebeccapurple;
+   box-sizing: border-box;
+}
+
+
+
+input[type=text] {
+  border: 2px  color(srgb green red) green(0, 255, 13);
+  border-radius: 8px;
+} 
+input[type=text] {
+  background-color: #3CBC8D;
+  color: rgb(148, 21, 21);
+}
+
+/* 1. ตั้งค่าพื้นฐานและฟอนต์ */
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #1a4d2e; /* สีเขียวเข้มตามที่คุณต้องการ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. สไตล์ของกล่องฟอร์ม (Card) */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); /* เพิ่มเงาให้ดูเด่นบนพื้นหลังเข้ม */
+    width: 100%;
+    max-width: 600px;
+}
+
+/* 3. หัวข้อแบบเท่ๆ */
+h2 {
+    font-family: 'Black Ops One', cursive; /* ฟอนต์หัวข้อที่คุณเลือก */
+    text-align: center;
+    color: #1a4d2e;
+    border-bottom: 3px solid #4CAF50;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* 4. การจัดการ Layout ของ Input */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 10px; /* ระยะห่างระหว่างคอลัมน์ */
+}
+
+.row > div {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #444;
+    font-size: 0.9em;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="date"], 
+input[type="number"], 
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* สำคัญมาก: เพื่อให้ padding ไม่ดันขนาดช่อง */
+    font-family: 'Kanit', sans-serif;
+}
+
+/* 5. เอฟเฟกต์ตอนคลิกที่ช่องกรอก */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.2);
+}
+
+/* 6. ปุ่ม Submit */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #3e8e41;
+    transform: translateY(-2px); /* ลอยขึ้นเล็กน้อยตอนเอาเมาส์วาง */
+}
+
+/* 7. ส่วนของข้อความสำเร็จและหัวใจ */
+#success-message {
+    display: none; /* ซ่อนไว้ก่อน จะโชว์เมื่อกดปุ่ม */
+    text-align: center;
+    padding: 30px;
+}
+
+.heart-icon {
+    color: #e74c3c;
+    fill: #e74c3c;
+    display: inline-block;
+    vertical-align: middle;
+    /* เรียกใช้ Animation หัวใจเต้น */
+    animation: heartbeat 1.2s infinite; 
+}
+
+/* 8. Keyframes สำหรับอนิเมชั่นหัวใจเต้น */
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    20% { transform: scale(1.25); }
+    40% { transform: scale(1); }
+    60% { transform: scale(1.15); }
+    80% { transform: scale(1); }
+    100% { transform: scale(1); }
+}

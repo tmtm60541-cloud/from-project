@@ -1,0 +1,26 @@
+.container {
+    border: 2px solid #D2691E;
+    padding: 20px;
+    width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+.banner {
+     border: 1px solid  rebeccapurple; 
+     padding: 10px; margin-bottom: 10px;
+     av a { margin: 0 5px; font-style: italic; text-decoration: underline;
+     }
+    }
+    .profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid rgb(76, 241, 76);
+    margin: 10px auto;
+}
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+table, th, td { border: 1px solid black; }
+
+
+
+
